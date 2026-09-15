@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saatvik Kher</title>
+<meta name="description" content="Saatvik Kher is a PhD candidate in Computer Science at UC Irvine, advised by Padhraic Smyth. He develops statistical methods for uncertainty quantification and calibration in large language models.">
+<meta name="author" content="Saatvik Kher">
+<link rel="canonical" href="https://saatvikkher.github.io/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Saatvik Kher">
+<meta property="og:description" content="PhD candidate in Computer Science at UC Irvine working on uncertainty quantification and calibration for large language models.">
+<meta property="og:url" content="https://saatvikkher.github.io/">
+<meta property="og:image" content="https://saatvikkher.github.io/images/profile.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#about">Skip to content</a>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="/">Saatvik Kher</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="/cv/">CV</a></li>
+      <li>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17a5 5 0 1 1 0-10 5 5 0 0 1 0 10Zm0-13.5a1 1 0 0 1 1 1V6a1 1 0 0 1-2 0V4.5a1 1 0 0 1 1-1Zm0 15a1 1 0 0 1 1 1V21a1 1 0 0 1-2 0v-1.5a1 1 0 0 1 1-1ZM3.5 12a1 1 0 0 1 1-1H6a1 1 0 0 1 0 2H4.5a1 1 0 0 1-1-1Zm14.5 0a1 1 0 0 1 1-1h1.5a1 1 0 0 1 0 2H19a1 1 0 0 1-1-1ZM5.6 5.6a1 1 0 0 1 1.4 0l1.1 1.1a1 1 0 1 1-1.4 1.4L5.6 7a1 1 0 0 1 0-1.4Zm10.3 10.3a1 1 0 0 1 1.4 0l1.1 1.1a1 1 0 0 1-1.4 1.4l-1.1-1.1a1 1 0 0 1 0-1.4Zm2.5-10.3a1 1 0 0 1 0 1.4L17.3 8.1a1 1 0 1 1-1.4-1.4L17 5.6a1 1 0 0 1 1.4 0ZM8.1 15.9a1 1 0 0 1 0 1.4L7 18.4A1 1 0 0 1 5.6 17l1.1-1.1a1 1 0 0 1 1.4 0Z"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 13.4A9 9 0 1 1 10.6 2.4a7 7 0 1 0 11 11Z"/></svg>
+        </button>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <header class="hero">
+    <img src="/images/profile.jpg" width="800" height="800" alt="Saatvik Kher">
+    <div>
+      <h1>Saatvik Kher</h1>
+      <p class="role">PhD Candidate in Computer Science, University of California, Irvine<br>Advised by <a href="https://ics.uci.edu/~smyth/">Padhraic Smyth</a></p>
+      <p class="tagline">I develop statistical methods that make large language model evaluations reliable, well-calibrated, and cost-efficient.</p>
+      <ul class="links">
+        <li><a href="mailto:sukher@uci.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4.2-8 5-8-5V6l8 5 8-5v2.2Z"/></svg>Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=OXbFw1QAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 8l11 6 9-4.9V17h2V8L12 2ZM5 13.2V17c0 2.2 3.1 4 7 4s7-1.8 7-4v-3.8l-7 3.8-7-3.8Z"/></svg>Google Scholar</a></li>
+        <li><a href="https://www.linkedin.com/in/saatvik-kher/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.55 4.78 5.87V21h-4v-5.6c0-1.34-.03-3.07-1.9-3.07-1.9 0-2.2 1.46-2.2 2.97V21h-4V9Z"/></svg>LinkedIn</a></li>
+        <li><a href="/cv/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm-1 7V3.5L18.5 9H13Z"/></svg>CV</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <aside class="callout">
+    <p><strong>Seeking Summer 2027 internships.</strong> I am looking for applied scientist, research scientist, and AI/ML engineering or research roles. Reach me at <a href="mailto:sukher@uci.edu">sukher@uci.edu</a>.</p>
+  </aside>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I am a 3rd-year Computer Science PhD candidate at the University of California, Irvine, where I am fortunate to be advised by <a href="https://ics.uci.edu/~smyth/">Padhraic Smyth</a>.</p>
+    <p>I develop statistical methods for uncertainty quantification and calibration in large language models, with a focus on making LLM evaluations and LLM-as-a-judge scores reliable, well-calibrated, and cost-efficient. My work combines Bayesian inference with sequential decision-making to quantify uncertainty in black-box model behavior and to adaptively allocate evaluation and labeling effort. I also study online learning with multi-armed bandits for human-AI interaction and algorithmic fairness.</p>
+    <p>At UC Irvine I am a data curator for the <a href="https://archive.ics.uci.edu/">UCI Machine Learning Repository</a> and a member of the <a href="https://create.ics.uci.edu/">Steckler Center for Responsible, Ethical, and Accessible Technology</a>. Since May 2026 I have also been a research collaborator at Google.</p>
+    <p>Before Irvine I earned a B.A. in Computer Science and Mathematics from Pomona College. I held ML research positions with the <a href="https://math.williams.edu/small/">SMALL NSF REU</a> at Williams College and at the <a href="https://www.play2prevent.org/">Yale School of Medicine</a>.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="timeline">
+      <li>
+        <span class="when">2024 &ndash; 2028 (expected)</span>
+        <div class="what">
+          <strong>Ph.D. Candidate in Computer Science</strong><br>
+          <span class="org">University of California, Irvine &middot; Advisor: Padhraic Smyth</span>
+        </div>
+      </li>
+      <li>
+        <span class="when">2024 &ndash; 2026</span>
+        <div class="what">
+          <strong>M.S. in Computer Science</strong><br>
+          <span class="org">University of California, Irvine</span>
+        </div>
+      </li>
+      <li>
+        <span class="when">2020 &ndash; 2024</span>
+        <div class="what">
+          <strong>B.A. in Computer Science &amp; Mathematics, <em>cum laude</em></strong><br>
+          <span class="org">Pomona College</span>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="news">
+    <h2>News</h2>
+    <ul class="news">
+      <li><time>May 2026</time><span>Started a research collaboration with Google, working on LLM calibration and uncertainty quantification.</span></li>
+      <li><time>Jan 2026</time><span>&ldquo;Measuring the Impact of Missingness in Traffic Stop Data&rdquo; published in <em>Harvard Data Science Review</em>.</span></li>
+      <li><time>Dec 2025</time><span>&ldquo;Bayesian Evaluation of Large Language Model Behavior&rdquo; appeared at the NeurIPS 2025 Workshop on Evaluating the Evolving LLM Lifecycle.</span></li>
+      <li><time>Fall 2025</time><span>Teaching assistant for CS177: Applications of Probability in Computer Science at UC Irvine.</span></li>
+      <li><time>Sep 2024</time><span>Began my PhD at UC Irvine, supported by a Computer Science Department Research Fellowship.</span></li>
+    </ul>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <p class="note">* denotes joint first authorship. See also my <a href="https://scholar.google.com/citations?user=OXbFw1QAAAAJ&amp;hl=en">Google Scholar</a> profile.</p>
+
+    <h3>Published</h3>
+    <ul class="pubs">
+      <li>
+        <a class="title" href="https://doi.org/10.1162/99608f92.c45545cb">Measuring the Impact of Missingness in Traffic Stop Data</a>
+        <span class="authors"><span class="me">Saatvik Kher</span>, Johanna Hardin</span><br>
+        <span class="venue">Harvard Data Science Review, January 2026</span>
+        <div class="pill-row">
+          <a class="pill" href="https://doi.org/10.1162/99608f92.c45545cb">DOI</a>
+          <a class="pill" href="https://github.com/saatvikkher/missing-traffic">Code</a>
+        </div>
+      </li>
+      <li>
+        <a class="title" href="https://arxiv.org/abs/2511.10661">Bayesian Evaluation of Large Language Model Behavior</a>
+        <span class="authors">Rachel Longjohn, Shang Wu, <span class="me">Saatvik Kher</span>, Catarina Bel&eacute;m, Padhraic Smyth</span><br>
+        <span class="venue">NeurIPS 2025 Workshop on Evaluating the Evolving LLM Lifecycle</span>
+        <div class="pill-row">
+          <a class="pill" href="https://arxiv.org/abs/2511.10661">arXiv</a>
+        </div>
+      </li>
+      <li>
+        <a class="title" href="https://doi.org/10.1080/09332480.2024.2434435">How to Use Causal Inference to Study Use of Force</a>
+        <span class="authors">Jennifer Wyatt Bourgeois, Anna Haensch, <span class="me">Saatvik Kher</span>, Dean Knox, Gregory Lanzalotto, Tian An Wong</span><br>
+        <span class="venue">CHANCE, 37(4), 2024</span>
+        <div class="pill-row">
+          <a class="pill" href="https://doi.org/10.1080/09332480.2024.2434435">DOI</a>
+        </div>
+      </li>
+      <li>
+        <a class="title" href="https://doi.org/10.2196/46990">Identifying Game-Based Digital Biomarkers of Cognitive Risk for Adolescent Substance Misuse: Protocol for a Proof-of-Concept Study</a>
+        <span class="authors">Kammarauche Aneni, Ching-Hua Chen, Jenny Meyer, Youngsun T. Cho, Zachary Chase Lipton, <span class="me">Saatvik Kher</span>, Megan G. Jiao, Isabella Gomati de la Vega, Feza Umutoni, Robert A. McDougal, Lynn E. Fiellin</span><br>
+        <span class="venue">JMIR Research Protocols, November 2023</span>
+        <div class="pill-row">
+          <a class="pill" href="https://doi.org/10.2196/46990">DOI</a>
+        </div>
+      </li>
+      <li>
+        <a class="title" href="https://static1.squarespace.com/static/59d5ac1780bd5ef9c396eda6/t/64d25f095282f44c84bf142b/1691508489444/ID159_Clinical_2023.pdf">A Machine Learning Model Using In-Game Data for Predicting Unhealthy Substance Use Among Adolescents</a>
+        <span class="authors">Kammarauche Aneni, Ching-Hua Chen, Gaoqianxue Liu, <span class="me">Saatvik Kher</span>, Lynn E. Fiellin</span><br>
+        <span class="venue">MLHC Abstracts, 2023</span>
+        <div class="pill-row">
+          <a class="pill" href="https://static1.squarespace.com/static/59d5ac1780bd5ef9c396eda6/t/64d25f095282f44c84bf142b/1691508489444/ID159_Clinical_2023.pdf">PDF</a>
+        </div>
+      </li>
+    </ul>
+
+    <h3>Under review</h3>
+    <ul class="pubs">
+      <li>
+        <span class="title">Calibrated Prediction of Ordinal Scores with Distributional LLM Judges</span>
+        <span class="authors"><span class="me">Saatvik Kher</span>, Coen Adler, Padhraic Smyth</span>
+      </li>
+      <li>
+        <span class="title">Sequential Bayesian Evaluation of Large Language Model Behavior</span>
+        <span class="authors"><span class="me">Saatvik Kher</span>*, Rachel Longjohn*, Shang Wu, Catarina Bel&eacute;m, Padhraic Smyth</span>
+      </li>
+      <li>
+        <span class="title">Bayesian Learning to Select Fair Classifiers</span>
+        <span class="authors"><span class="me">Saatvik Kher</span>, Hyungrok Do, Judy Zhong, Padhraic Smyth</span>
+      </li>
+      <li>
+        <a class="title" href="https://arxiv.org/abs/2605.27999">Learning to Assign Prediction Tasks to Agents with Capacity Constraints</a>
+        <span class="authors">Shang Wu, <span class="me">Saatvik Kher</span>, Padhraic Smyth</span>
+        <div class="pill-row">
+          <a class="pill" href="https://arxiv.org/abs/2605.27999">arXiv</a>
+        </div>
+      </li>
+      <li>
+        <a class="title" href="https://arxiv.org/abs/2405.14878">Improving and Evaluating Machine Learning Methods for Forensic Shoeprint Matching</a>
+        <span class="authors">Divij Jain*, <span class="me">Saatvik Kher</span>*, Lena Liang*, Yufeng Wu*, Ashley Zheng*, Xizhen Cai, Anna Plantinga, Elizabeth Upton</span>
+        <div class="pill-row">
+          <a class="pill" href="https://arxiv.org/abs/2405.14878">arXiv</a>
+          <a class="pill" href="https://github.com/saatvikkher/SoleMate">Code</a>
+        </div>
+      </li>
+    </ul>
+
+    <h3>Presentations</h3>
+    <ul class="pubs">
+      <li>
+        <span class="title">Evaluating Machine Learning Methods for Shoeprint Matching</span>
+        <span class="authors">Simon Angoluan, Divij Jain, <span class="me">Saatvik Kher</span>, Lena Liang, Yufeng Wu, Ashley Zheng</span><br>
+        <span class="venue">NESS-NextGen Data Science Day, October 2023</span>
+        <div class="pill-row"><span class="pill award">Best Poster Award</span></div>
+      </li>
+      <li>
+        <span class="title">Open Policing Project: Creating a SQL Database</span>
+        <span class="authors"><span class="me">Saatvik Kher</span>, Johanna Hardin</span><br>
+        <span class="venue">Claremont Center for Mathematical Sciences, September 2023</span>
+      </li>
+      <li>
+        <span class="title">Characterizing Missing Traffic Stop Data</span>
+        <span class="authors"><span class="me">Saatvik Kher</span>, Kyle Torres, Johanna Hardin</span><br>
+        <span class="venue">Claremont Center for Mathematical Sciences, September 2022</span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>Research Experience</h2>
+
+    <ul class="timeline">
+      <li>
+        <span class="when">May 2026 &ndash; present</span>
+        <div class="what">
+          <strong>Research Collaborator</strong><br>
+          <span class="org">Google, Irvine, CA</span>
+          <ul>
+            <li>Building calibration and uncertainty quantification methods for LLMs, anomaly detection for large-scale time series, and skill routing for LLM agents.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <span class="when">Jan 2025 &ndash; present</span>
+        <div class="what">
+          <strong>Graduate Student Researcher</strong><br>
+          <span class="org">UC Irvine</span>
+          <ul>
+            <li>Developed Bayesian and distributional methods for uncertainty quantification in LLM evaluation: calibrated LLM-as-a-judge models that capture annotator disagreement on ordinal rating tasks, and a sequential Bayesian framework that quantifies stochasticity in benchmark scores and adaptively selects prompts for cost-effective evaluation.</li>
+            <li>Designed Bayesian multi-armed bandit algorithms for online selection and assignment of human and AI agents, jointly optimizing predictive accuracy, subgroup fairness, and capacity constraints, with regret guarantees and significant empirical gains.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <span class="when">May 2022 &ndash; Dec 2024</span>
+        <div class="what">
+          <strong>Research Fellow</strong><br>
+          <span class="org">Pomona College</span>
+          <ul>
+            <li>Conducted a statistical analysis of missing-data mechanisms and racial bias in 200M+ US traffic stops from the Stanford Open Policing Project.</li>
+            <li>Applied causal inference methods to estimate racial disparities in police use of force, addressing selection bias and non-random missingness in observational data.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <span class="when">Jun 2023 &ndash; Aug 2023</span>
+        <div class="what">
+          <strong>REU Researcher</strong><br>
+          <span class="org">SMALL (NSF REU), Williams College</span>
+          <ul>
+            <li>Improved robustness of machine learning methods for forensic shoeprint matching under distribution shift using novel clustering and phase-correlation similarity features.</li>
+            <li>Built and deployed an explainable machine learning application for forensic shoeprint matching, surfacing model evidence to forensic practitioners.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <span class="when">Jun 2022 &ndash; Sep 2022</span>
+        <div class="what">
+          <strong>Machine Learning Researcher</strong><br>
+          <span class="org">Yale University School of Medicine</span>
+          <ul>
+            <li>Analyzed video game log data to identify features predictive of substance misuse in teens.</li>
+            <li>Trained and evaluated interpretable machine learning models in Sklearn for predicting unhealthy substance use, supporting early intervention.</li>
+          </ul>
+        </div>
+      </li>
+    </ul>
+
+  </section>
+
+  <section id="awards">
+    <h2>Fellowships &amp; Awards</h2>
+    <ul class="compact">
+      <li><span class="when">Sep 2024</span><div>UCI Computer Science Department Research Fellowship</div></li>
+      <li><span class="when">May 2024</span><div>Sigma Xi</div></li>
+      <li><span class="when">Oct 2023</span><div>Best Poster Award, NESS-NextGen Data Science Day</div></li>
+      <li><span class="when">May 2023</span><div>Kenneth Cooke Summer Research Fellowship</div></li>
+      <li><span class="when">May 2022</span><div>Pomona College Summer Undergraduate Research Project (SURP)</div></li>
+      <li><span class="when">2020 &ndash; 2024</span><div>Pomona College Scholar</div></li>
+    </ul>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <ul class="grid-2">
+      <li><span>CS175: Projects in AI (NLP)<span class="school">UC Irvine</span></span><span class="term">Winter 2026</span></li>
+      <li><span>CS177: Applications of Probability in Computer Science<span class="school">UC Irvine</span></span><span class="term">Fall 2025</span></li>
+      <li><span>CS140: Algorithms<span class="school">Pomona College</span></span><span class="term">Spring 2024</span></li>
+      <li><span>CS181SY: Managing Complex Systems<span class="school">Pomona College</span></span><span class="term">Spring 2024</span></li>
+      <li><span>CS158: Machine Learning<span class="school">Pomona College</span></span><span class="term">Fall 2023</span></li>
+      <li><span>MATH158: Statistical Linear Models<span class="school">Pomona College</span></span><span class="term">Spring 2023</span></li>
+      <li><span>CS054: Discrete Math &amp; Functional Programming<span class="school">Pomona College</span></span><span class="term">Fall 2022</span></li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Programming languages</dt><dd>Python, Java, R, SQL</dd>
+      <dt>ML libraries &amp; tools</dt><dd>PyTorch, Sklearn, pandas, Docker, Git</dd>
+      <dt>Methods</dt><dd>Bayesian inference, uncertainty quantification, calibration, LLM evaluation, online learning, time series analysis</dd>
+    </dl>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Last updated September 2026</span>
+    <span><a href="/cv/">CV</a> &middot; <a href="https://scholar.google.com/citations?user=OXbFw1QAAAAJ&amp;hl=en">Google Scholar</a> &middot; <a href="mailto:sukher@uci.edu">sukher@uci.edu</a></span>
+  </div>
+</footer>
+
+<script src="/assets/theme.js"></script>
+
+</body>
+</html>
