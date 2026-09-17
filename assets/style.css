@@ -431,10 +431,42 @@ a.pill:hover {
   text-decoration: none;
 }
 
-.pill.award {
-  background: var(--accent-soft);
-  color: var(--accent-text);
+
+/* ---------- publication type tags ---------- */
+
+.tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  border: 1px solid transparent;
+  white-space: nowrap;
 }
+
+.tag-journal    { --tag-bg: #e6edfc; --tag-text: #26499b; }
+.tag-magazine   { --tag-bg: #fdeddd; --tag-text: #8f4f0d; }
+.tag-conference { --tag-bg: #f1e7fc; --tag-text: #66399f; }
+.tag-workshop   { --tag-bg: #e2f4e8; --tag-text: #1d663a; }
+.tag-preprint   { --tag-bg: #eceff2; --tag-text: #48535e; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .tag-journal    { --tag-bg: #1a2749; --tag-text: #a6c0f5; }
+  :root:not([data-theme="light"]) .tag-magazine   { --tag-bg: #3a2814; --tag-text: #f3bc80; }
+  :root:not([data-theme="light"]) .tag-conference { --tag-bg: #2b1e44; --tag-text: #c9adf2; }
+  :root:not([data-theme="light"]) .tag-workshop   { --tag-bg: #143020; --tag-text: #86d5a1; }
+  :root:not([data-theme="light"]) .tag-preprint   { --tag-bg: #262b30; --tag-text: #adb8c2; }
+}
+
+:root[data-theme="dark"] .tag-journal    { --tag-bg: #1a2749; --tag-text: #a6c0f5; }
+:root[data-theme="dark"] .tag-magazine   { --tag-bg: #3a2814; --tag-text: #f3bc80; }
+:root[data-theme="dark"] .tag-conference { --tag-bg: #2b1e44; --tag-text: #c9adf2; }
+:root[data-theme="dark"] .tag-workshop   { --tag-bg: #143020; --tag-text: #86d5a1; }
+:root[data-theme="dark"] .tag-preprint   { --tag-bg: #262b30; --tag-text: #adb8c2; }
 
 /* ---------- experience ---------- */
 
